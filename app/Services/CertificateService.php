@@ -1,0 +1,4 @@
+generate certificate
+call PDFService
+call SignatureService
+save database record
